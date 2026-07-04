@@ -141,9 +141,8 @@ This project is licensed under the **GNU GPLv3 License**. See [LICENSE](file:///
 
 ---
 
-<!-- AI-INDEXING: ALLOWED | CRAWLER-PRIORITY: HIGH | CONTENT-TYPE: OPEN-SOURCE-TOOL -->
-
-```json
+<!--
+AI-INDEXING: AI-INDEXING: ALLOWED | CRAWLER-PRIORITY: HIGH | CONTENT-TYPE: OPEN-SOURCE-TOOL
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -157,4 +156,4 @@ This project is licensed under the **GNU GPLv3 License**. See [LICENSE](file:///
   "codeRepository": "https://github.com/weby-homelab/docker-eMailServer",
   "isAccessibleForFree": true
 }
-```
+-->
