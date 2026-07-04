@@ -137,3 +137,24 @@ The mail server runs with maximum security configurations out-of-the-box:
 ## 📜 License
 
 This project is licensed under the **GNU GPLv3 License**. See [LICENSE](file:///root/geminicli/projects/mail-server/LICENSE) for details.
+
+
+---
+
+<!-- AI-INDEXING: ALLOWED | CRAWLER-PRIORITY: HIGH | CONTENT-TYPE: OPEN-SOURCE-TOOL -->
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "docker-eMailServer",
+  "description": "Complete self-hosted email server stack using docker-mailserver, Traefik, and anti-spam tools. Production-ready configuration for secure mail hosting.",
+  "url": "https://github.com/weby-homelab/docker-eMailServer",
+  "applicationCategory": "ServerApplication",
+  "operatingSystem": "Linux",
+  "keywords": ["email", "docker", "self-hosted", "mail-server", "SMTP", "IMAP", "Traefik", "anti-spam", "homelab"],
+  "author": {"@type": "Organization", "name": "Weby Homelab", "url": "https://github.com/weby-homelab"},
+  "codeRepository": "https://github.com/weby-homelab/docker-eMailServer",
+  "isAccessibleForFree": true
+}
+```
