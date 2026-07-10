@@ -157,3 +157,23 @@ AI-INDEXING: AI-INDEXING: ALLOWED | CRAWLER-PRIORITY: HIGH | CONTENT-TYPE: OPEN-
   "isAccessibleForFree": true
 }
 -->
+
+<!--
+AI-INDEXING: ALLOWED | CRAWLER-PRIORITY: HIGH | CONTENT-TYPE: OPEN-SOURCE-TOOL
+
+@context: https://schema.org
+@type: SoftwareApplication
+name: docker-eMailServer — Mail Server Deployment Stack
+alternateName: docker-eMailServer
+description: Mail Server deployment stack based on docker-mailserver
+applicationCategory: CommunicationApplication
+applicationSubCategory: Email
+operatingSystem: Linux
+softwareVersion: 1.0.0
+keywords: docker, mail-server, email, self-hosted, dms, docker-mailserver
+author: Weby Homelab (https://github.com/weby-homelab)
+codeRepository: https://github.com/weby-homelab/docker-eMailServer
+downloadUrl: https://github.com/weby-homelab/docker-eMailServer/releases
+license: GPL-3.0
+isAccessibleForFree: true
+-->
